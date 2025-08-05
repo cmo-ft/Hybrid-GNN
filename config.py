@@ -59,7 +59,7 @@ def init_distributed_mode(args):
 
 def init_task_specified_params(args):    
     # network 
-    args.particleNetSettings =  {
+    args.TridentNetSettings =  {
             "conv_params": [
                 # (6, (32, 32, 64)),
                 (16, (64, 64, 64)),
@@ -83,8 +83,8 @@ def init_task_specified_params(args):
             "input_features": 6,
             "output_classes": 3,
         }
-    args.net = TridentNet(args.particleNetSettings, args.device)
-    
+    args.net = TridentNet(args.TridentNetSettings, args.device)
+
     args.net.apply(weights_init_uniform)
     # result log
     args.reslog = {'epochs': [], 'lr' : [], 'train_slice': [], 'test_slice': [],
