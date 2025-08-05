@@ -15,7 +15,7 @@ num_epochs=100
 num_slices_train=2
 num_slices_test=1
 num_slices_apply=1
-lr=0.0004
+lr=0.001
 batch_size=512
 #batch_size=1
 # Apply only
